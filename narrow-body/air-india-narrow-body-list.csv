@@ -1,0 +1,75 @@
+ ,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,Status Type ,,,,,,Split,,,,,,,,Cabin Type,,,,,,,,,,
+,,New,Cabin introduced by Tata Group as part of Refurbishment Program,,,,,Type,A320neo,A321neo,A320-200,A321-200,A319-100,Total,,C,Bussiness,,,,,,,,,
+,,Old ,Pre-Tata group cabin,,,,,New,47,0,0,0,0,47,,W,Premium Economy,,,,,,,,,
+,,NewV,Vistara Cabin,,,,,Old ,0,0,4,13,4,21,,Y,Economy ,,,,,,,,,
+,,,,,,,,NewV,47,10,0,0,0,57,,,,,,,,,,,,
+,,,,,,,,Total,94,10,4,13,4,125,,,,,,,,,,,,
+,,,,,,,,,`,,,,,,,,,,,,,,,,,
+,,,,,,,,,`,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,
+,Main Legacy Aircraft,,,,,,,,,Vistara Aircraft,,,,,,,,,Aicraft Leased Post Tata Acquisition,,,,,,,
+,No.,Aircraft,Registeration ,Status,C,W,Y,Total ,,No.,Aircraft,Registeration ,Status,C,W,Y,Total ,,No.,Aircraft,Registeration ,Status,C,W,Y,Total 
+,1,A320neo,VT-EXF,New,8,24,132,164,,1,A320neo,VT-ATV,NewV,8,24,132,164,,1,A320neo,VT-RTT*,New,8,24,132,164
+,2,A320neo,VT-EXG,New,8,24,132,164,,2,A320neo,VT-TNB,NewV,8,24,132,164,,2,A320neo,VT-RTU*,New,8,24,132,164
+,3,A320neo,VT-EXH,New,8,24,132,164,,3,A320neo,VT-TNC,NewV,8,24,132,164,,3,A320neo,VT-RTJ*,New,8,24,132,164
+,4,A320neo,VT-EXI,New,8,24,132,164,,4,A320neo,VT-TNE,NewV,8,24,132,164,,4,A320neo,VT-RTV*,New,8,24,132,164
+,5,A320neo,VT-EXJ,New,8,24,132,164,,5,A320neo,VT-TNF,NewV,8,24,132,164,,5,A320neo,VT-RTW*,New,8,24,132,164
+,6,A320neo,VT-EXK,New,8,24,132,164,,6,A320neo,VT-TNH,NewV,8,24,132,164,,6,A320neo,VT-RTX*,New,8,24,132,164
+,7,A320neo,VT-EXL,New,8,24,132,164,,7,A320neo,VT-TNI,NewV,8,24,132,164,,7,A320neo,VT-RTK*,New,8,24,132,164
+,8,A320neo,VT-EXM,New,8,24,132,164,,8,A320neo,VT-TNJ,NewV,8,24,132,164,,8,A320neo,VT-RTL*,New,8,24,132,164
+,9,A320neo,VT-EXN,New,8,24,132,164,,9,A320neo,VT-TNK,NewV,8,24,132,164,,9,A320neo,VT-RTS*,New,8,24,132,164
+,10,A320neo,VT-EXO,New,8,24,132,164,,10,A320neo,VT-TNP,New,8,24,132,164,,10,A320neo,VT-RTY*,New,8,24,132,164
+,11,A320neo,VT-EXP,New,8,24,132,164,,11,A320neo,VT-TNQ,NewV,8,24,132,164,,11,A320neo,VT-RTZ*,New,8,24,132,164
+,12,A320neo,VT-EXQ,New,8,24,132,164,,12,A320neo,VT-TNR,New,8,24,132,164,,12,A320neo,VT-RTM*,New,8,24,132,164
+,13,A320neo,VT-EXR,New,8,24,132,164,,13,A320neo,VT-TNS,New,8,24,132,164,,13,A320neo,VT-RTN,New,8,24,132,164
+,14,A320neo,VT-EXS,New,8,24,132,164,,14,A320neo,VT-TNU,NewV,8,24,132,164,,14,A320neo,VT-RIO,New,8,24,132,164
+,15,A320neo,VT-EXT,New,8,24,132,164,,15,A320neo,VT-TNV,NewV,8,24,132,164,,,,,,,,,
+,16,A320neo,VT-EXU,New,8,24,132,164,,16,A320neo,VT-TNW,NewV,8,24,132,164,,,,,,,,,
+,17,A320neo,VT-EXV,New,8,24,132,164,,17,A320neo,VT-TNX,NewV,8,24,132,164,,,,,,,,,
+,18,A320neo,VT-CID,New,8,24,132,164,,18,A320neo,VT-TNY,New,8,24,132,164,,Note,,,,,,,
+,19,A320neo,VT-CIE,New,8,24,132,164,,19,A320neo,VT-TNZ,NewV,8,24,132,164,,Aircrafts which have a star (*) after its registeration have the new cabin interiors but the old livery,,,,,,,
+,20,A320neo,VT-CIF,New,8,24,132,164,,20,A320neo,VT-TQA,New,8,24,132,164,,There are 12 of them all of which will be repainted over due course,,,,,,,
+,21,A320neo,VT-CIG,New,8,24,132,164,,21,A320neo,VT-TQB,NewV,8,24,132,164,,,,,,,,,
+,22,A320neo,VT-CIH,New,8,24,132,164,,22,A320neo,VT-TQC,NewV,8,24,132,164,,,,,,,,,
+,23,A320neo,VT-CIM,New,8,24,132,164,,23,A320neo,VT-TQD,NewV,8,24,132,164,,,,,,,,,
+,24,A320neo,VT-CIN,New,8,24,132,164,,24,A320neo,VT-TQE,NewV,8,24,132,164,,,,,,,,,
+,25,A320neo,VT-CIO,New,8,24,132,164,,25,A320neo,VT-TQF,New,8,24,132,164,,,,,,,,,
+,26,A320neo,VT-CIP,New,8,24,132,164,,26,A320neo,VT-TQG,NewV,8,24,132,164,,,,,,,,,
+,27,A320neo,VT-CIQ,New,8,24,132,164,,27,A320neo,VT-TQH,NewV,8,24,132,164,,,,,,,,,
+,28,A321-200,VT-PPH,Old ,12,0,170,182,,28,A320neo,VT-TQI,NewV,8,24,132,164,,,,,,,,,
+,29,A321-200,VT-PPI,Old ,12,0,170,182,,29,A320neo,VT-TQJ,NewV,8,24,132,164,,,,,,,,,
+,30,A321-200,VT-PPJ,Old ,12,0,170,182,,30,A320neo,VT-TQK,NewV,8,24,132,164,,,,,,,,,
+,31,A321-200,VT-PPK,Old ,12,0,170,182,,31,A320neo,VT-TQL,NewV,8,24,132,164,,,,,,,,,
+,32,A321-200,VT-PPL,Old ,12,0,170,182,,32,A320neo,VT-TQM,NewV,8,24,132,164,,,,,,,,,
+,33,A321-200,VT-PPM,Old ,12,0,170,182,,33,A320neo,VT-TQN,NewV,8,24,132,164,,,,,,,,,
+,34,A321-200,VT-PPO,Old ,12,0,170,182,,34,A320neo,VT-TQO,NewV,8,24,132,164,,,,,,,,,
+,35,A321-200,VT-PPQ,Old ,12,0,170,182,,35,A320neo,VT-TQP,NewV,8,24,132,164,,,,,,,,,
+,36,A321-200,VT-PPT,Old ,12,0,170,182,,36,A320neo,VT-TQQ,NewV,8,24,132,164,,,,,,,,,
+,37,A321-200,VT-PPU,Old ,12,0,170,182,,37,A320neo,VT-TQR,NewV,8,24,132,164,,,,,,,,,
+,38,A321-200,VT-PPV,Old ,12,0,170,182,,38,A320neo,VT-TQS,NewV,8,24,132,164,,,,,,,,,
+,39,A321-200,VT-PPW,Old ,12,0,170,182,,39,A320neo,VT-TQT,NewV,8,24,132,164,,,,,,,,,
+,40,A321-200,VT-PPX,Old ,12,0,170,182,,40,A320neo,VT-TQU,NewV,8,24,132,164,,,,,,,,,
+,41,A320-200,VT-EDC,Old ,12,0,138,150,,41,A320neo,VT-TQV,NewV,8,24,132,164,,,,,,,,,
+,42,A320-200,VT-EDD,Old ,12,0,138,150,,42,A320neo,VT-TQW,NewV,8,24,132,164,,,,,,,,,
+,43,A320-200,VT-EDE,Old ,12,0,138,150,,43,A320neo,VT-TQX,NewV,8,24,132,164,,,,,,,,,
+,44,A320-200,VT-EDF,Old ,12,0,138,150,,44,A320neo,VT-TNL,NewV,0,0,180,180,,,,,,,,,
+,,,,,,,,,,45,A320neo,VT-TNM,NewV,0,0,180,180,,,,,,,,,
+,,,,,,,,,,46,A320neo,VT-TNN,NewV,0,0,180,180,,,,,,,,,
+,Aircraft which will be retired,,,,,,,,,47,A320neo,VT-TYA,NewV,0,0,180,180,,,,,,,,,
+,No.,Aircraft,Registeration ,Status,C,W,Y,Total ,,48,A320neo,VT-TYB,NewV,0,0,180,180,,,,,,,,,
+,1,A319-100,VT-SCH,Old ,8,0,114,122,,49,A320neo,VT-TYC,NewV,0,0,180,180,,,,,,,,,
+,2,A319-100,VT-SCQ,Old ,8,0,114,122,,50,A320neo,VT-TYD,NewV,0,0,180,180,,,,,,,,,
+,3,A319-100,VT-SCR,Old ,8,0,114,122,,51,A320neo,VT-TYE,NewV,0,0,180,180,,,,,,,,,
+,4,A319-100,VT-SCV,Old ,8,0,114,122,,52,A320neo,VT-TYF,NewV,0,0,180,180,,,,,,,,,
+,,,,,,,,,,53,A320neo,VT-TYG,NewV,0,0,180,180,,,,,,,,,
+,,,,,,,,,,54,A321neo,VT-TVA,NewV,12,24,152,188,,,,,,,,,
+,,,,,,,,,,55,A321neo,VT-TVB,NewV,12,24,152,188,,,,,,,,,
+,,,,,,,,,,56,A321neo,VT-TVC,NewV,12,24,152,188,,,,,,,,,
+,,,,,,,,,,57,A321neo,VT-TVD,NewV,12,24,152,188,,,,,,,,,
+,,,,,,,,,,58,A321neo,VT-TVE,NewV,12,24,152,188,,,,,,,,,
+,,,,,,,,,,59,A321neo,VT-TVF,NewV,12,24,152,188,,,,,,,,,
+,,,,,,,,,,60,A321neo,VT-TVG,NewV,12,24,152,188,,,,,,,,,
+,,,,,,,,,,61,A321neo,VT-TVH,NewV,12,24,152,188,,,,,,,,,
+,,,,,,,,,,62,A321neo,VT-TVI,NewV,12,24,152,188,,,,,,,,,
+,,,,,,,,,,63,A321neo,VT-TVJ ,NewV,12,24,152,188,,,,,,,,,
