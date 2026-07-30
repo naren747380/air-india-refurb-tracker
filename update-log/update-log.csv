@@ -16,9 +16,9 @@
 ,11,20 May 2026,AI - Narrow Body,"VT-TNP updated to ""New"" from ""NewV"""
 ,12,24 May 2026,Future Aircraft,MSN1320 (VT-AWD) status changed from Being Prepped for Assembly to Undergoing Final Assembly
 ,13,1 June 2026,AI - 787 Refurbishment,"VT-ANP status changed from ""Ongoing"" to ""Refurbished"""
-,14,1 June 2026,AI - Wide Body,"VT-ANP status changed from ""Old"" to ""New"" "
+,14,1 June 2026,AI - Wide Body,"VT-ANP status changed from ""Old"" to ""New"""
 ,15,3 June 2026,Future Aircraft,"MSN802 registered as ""VT-JRP"""
-,16,5 June 2026,AI - Narrow Body,VT-SCF (a319-100) & VT-SCM (a319-100) have been retired
+,16,5 June 2026,AI - Narrow Body,VT-SCF (A319-100) & VT-SCM (A319-100) have been retired
 ,17,8 June 2026,Future Aircraft,MSN1320 (VT-AWD) status changed from Undergoing Final Assembly to Being Prepped for First Flight
 ,18,13 June 2026,Future Aircraft,MSN1310 status changed from Being Prepped for First Flight to First Test Flight Completed
 ,19,27 June 2026,AI - 787 Refurbishment,"VT-ANQ status changed from ""To Be Refurbished"" to ""Ongoing"""
@@ -26,10 +26,12 @@
 ,21,27 June 2026,AIX - 737MAX Refurbishment,"VT-BXS status changed from ""To Be Refurbished"" to ""Refurbished"""
 ,22,27 June 2026,Vistara Aircraft,VT-TQF finished refresh and is now back in service
 ,23,27 June 2026,Vistara Aircraft,VT-TNX ferried to Hosur for refresh
-,24,29 June 2026,AI - Narrow Body,"VT-TQF status changed from ""NewV"" to ""New"" "
+,24,29 June 2026,AI - Narrow Body,"VT-TQF status changed from ""NewV"" to ""New"""
 ,25,29 June 2026,Future Aircraft,MSN1320 (VT-AWC) status changed from first test flight completed to fourth test flight completed
 ,25,5 July 2026,Future Aircraft,MSN1320 (VT-AWC) status changed from fourth test flight completed to seventh test flight completed
 ,26,5 July 2026,Future Aircraft,MSN1310 (VT-AWC) status changed from seventh test flight completed to delivered
 ,27,5 July 2026,AI - Wide Body,MSN1310 (VT-AWC) added as a new aircraft to AI - Wide Body page
 ,28,9 July 2026,Future Aircraft,MSN831 status changed from To Be Assembled to Aircraft being Assembled
-,29,9 July 2026,Future Aircraft,MSN835 status changed from To Be Assembled to Assembly to Start Soon 
+,29,9 July 2026,Future Aircraft,MSN835 status changed from To Be Assembled to Assembly to Start Soon
+,30,23 July 2026,Future Aircraft,MSN831 status changed from Assembly to Start Soon to Being Prepped for Paint & Engines
+,31,23 July 2026,Future Aircraft,MSN835 status changed from To Be Assembled to Aircraft being Assembled
