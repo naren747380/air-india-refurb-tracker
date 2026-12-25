@@ -1,37 +1,104 @@
-,,,,
-,,,,
-,,,,
-,Log,,,
-,No.,Date,Page,Change
-,1,29 April 2026,Future Aircraft,MSN1301 status changed from first flight completed to second test flight completed
-,2,6 May 2026,Future Aircraft,MSN1301 status changed from second flight completed to fourth test flight completed
-,3,13 May 2026,Future Aircraft,"MSN1301 registered as ""VT-AWB"""
-,4,14 May 2026,Future Aircraft,MSN1301 status changed from fourth test flight completed to delivered
-,5,14 May 2026,Future Aircraft,MSN802 status changed from under assembly to being prepped for first flight
-,6,14 May 2026,AI - Wide Body,MSN1301 (VT-AWB) added as a new aircraft to AI - Wide Body page
-,7,14 May 2026,Future Aircraft,"MSN1310 registered as ""VT-AWC"""
-,8,14 May 2026,Future Aircraft,"MSN1320 registered as ""VT-AWD"""
-,9,19 May 2026,Vistara Aircraft,VT-TQF ferried to Hyderabad for refresh
-,10,20 May 2026,Vistara Aircraft,VT-TNP finished refresh and is now back in service
-,11,20 May 2026,AI - Narrow Body,"VT-TNP updated to ""New"" from ""NewV"""
-,12,24 May 2026,Future Aircraft,MSN1320 (VT-AWD) status changed from Being Prepped for Assembly to Undergoing Final Assembly
-,13,1 June 2026,AI - 787 Refurbishment,"VT-ANP status changed from ""Ongoing"" to ""Refurbished"""
-,14,1 June 2026,AI - Wide Body,"VT-ANP status changed from ""Old"" to ""New"""
-,15,3 June 2026,Future Aircraft,"MSN802 registered as ""VT-JRP"""
-,16,5 June 2026,AI - Narrow Body,VT-SCF (A319-100) & VT-SCM (A319-100) have been retired
-,17,8 June 2026,Future Aircraft,MSN1320 (VT-AWD) status changed from Undergoing Final Assembly to Being Prepped for First Flight
-,18,13 June 2026,Future Aircraft,MSN1310 status changed from Being Prepped for First Flight to First Test Flight Completed
-,19,27 June 2026,AI - 787 Refurbishment,"VT-ANQ status changed from ""To Be Refurbished"" to ""Ongoing"""
-,20,27 June 2026,AIX - 737MAX Refurbishment,"VT-BXR status changed from ""Ongoing"" to ""Refurbished"""
-,21,27 June 2026,AIX - 737MAX Refurbishment,"VT-BXS status changed from ""To Be Refurbished"" to ""Refurbished"""
-,22,27 June 2026,Vistara Aircraft,VT-TQF finished refresh and is now back in service
-,23,27 June 2026,Vistara Aircraft,VT-TNX ferried to Hosur for refresh
-,24,29 June 2026,AI - Narrow Body,"VT-TQF status changed from ""NewV"" to ""New"""
-,25,29 June 2026,Future Aircraft,MSN1320 (VT-AWC) status changed from first test flight completed to fourth test flight completed
-,25,5 July 2026,Future Aircraft,MSN1320 (VT-AWC) status changed from fourth test flight completed to seventh test flight completed
-,26,5 July 2026,Future Aircraft,MSN1310 (VT-AWC) status changed from seventh test flight completed to delivered
-,27,5 July 2026,AI - Wide Body,MSN1310 (VT-AWC) added as a new aircraft to AI - Wide Body page
-,28,9 July 2026,Future Aircraft,MSN831 status changed from To Be Assembled to Aircraft being Assembled
-,29,9 July 2026,Future Aircraft,MSN835 status changed from To Be Assembled to Assembly to Start Soon
-,30,23 July 2026,Future Aircraft,MSN831 status changed from Assembly to Start Soon to Being Prepped for Paint & Engines
-,31,23 July 2026,Future Aircraft,MSN835 status changed from To Be Assembled to Aircraft being Assembled
+,,,,,,,
+,,,,,,,
+,Log,,,,,,
+,No.,Date,Page,Change,,,
+,1,29 April 2026,Future Aircraft,MSN1301 status changed from first flight completed to second test flight completed,,,
+,2,6 May 2026,Future Aircraft,MSN1301 status changed from second flight completed to fourth test flight completed,,,
+,3,13 May 2026,Future Aircraft,"MSN1301 registered as ""VT-AWB""",,,
+,4,14 May 2026,Future Aircraft,MSN1301 status changed from fourth test flight completed to delivered,,,
+,5,14 May 2026,Future Aircraft,MSN802 status changed from under assembly to being prepped for first flight,,,
+,6,14 May 2026,AI - Wide Body,MSN1301 (VT-AWB) added as a new aircraft to AI - Wide Body page,,,
+,7,14 May 2026,Future Aircraft,"MSN1310 registered as ""VT-AWC""",,,
+,8,14 May 2026,Future Aircraft,"MSN1320 registered as ""VT-AWD""",,,
+,9,19 May 2026,Vistara Aircraft,VT-TQF ferried to Hyderabad for refresh,,,
+,10,20 May 2026,Vistara Aircraft,VT-TNP finished refresh and is now back in service,,,
+,11,20 May 2026,AI - Narrow Body,"VT-TNP updated to ""New"" from ""NewV""",,,
+,12,24 May 2026,Future Aircraft,MSN1320 (VT-AWD) status changed from Being Prepped for Assembly to Undergoing Final Assembly,,,
+,13,1 June 2026,AI - 787 Refurbishment,"VT-ANP status changed from ""Ongoing"" to ""Refurbished""",,,
+,14,1 June 2026,AI - Wide Body,"VT-ANP status changed from ""Old"" to ""New""",,,
+,15,3 June 2026,Future Aircraft,"MSN802 registered as ""VT-JRP""",,,
+,16,5 June 2026,AI - Narrow Body,VT-SCF (a319-100) & VT-SCM (a319-100) have been retired,,,
+,17,8 June 2026,Future Aircraft,MSN1320 (VT-AWD) status changed from Undergoing Final Assembly to Being Prepped for First Flight,,,
+,18,13 June 2026,Future Aircraft,MSN1310 status changed from Being Prepped for First Flight to First Test Flight Completed,,,
+,19,27 June 2026,AI - 787 Refurbishment,"VT-ANQ status changed from ""To Be Refurbished"" to ""Ongoing""",,,
+,20,27 June 2026,AIX - 737MAX Refurbishment,"VT-BXR status changed from ""Ongoing"" to ""Refurbished""",,,
+,21,27 June 2026,AIX - 737MAX Refurbishment,"VT-BXS status changed from ""To Be Refurbished"" to ""Refurbished""",,,
+,22,27 June 2026,Vistara Aircraft,VT-TQF finished refresh and is now back in service,,,
+,23,27 June 2026,Vistara Aircraft,VT-TNX ferried to Hosur for refresh,,,
+,24,29 June 2026,AI - Narrow Body,"VT-TQF status changed from ""NewV"" to ""New""",,,
+,25,29 June 2026,Future Aircraft,MSN1310 (VT-AWC) status changed from first test flight completed to fourth test flight completed,,,
+,25,5 July 2026,Future Aircraft,MSN1310 (VT-AWC) status changed from fourth test flight completed to seventh test flight completed,,,
+,26,5 July 2026,Future Aircraft,MSN1310 (VT-AWC) status changed from seventh test flight completed to delivered,,,
+,27,5 July 2026,AI - Wide Body,MSN1310 (VT-AWC) added as a new aircraft to AI - Wide Body page,,,
+,28,9 July 2026,Future Aircraft,MSN831 status changed from To Be Assembled to Aircraft being Assembled,,,
+,29,9 July 2026,Future Aircraft,MSN835 status changed from To Be Assembled to Assembly to Start Soon,,,
+,30,23 July 2026,Future Aircraft,MSN831 status changed from Assembly to Start Soon to Being Prepped for Paint & Engines,,,
+,31,23 July 2026,Future Aircraft,MSN835 status changed from To Be Assembled to Aircraft being Assembled,,,
+,32,2 August 2026,Future Aircraft,MSN1320 (VT-AWD) status changed from Being Prepped for First Flight to First Test Flight Completed,,,
+,33,2 August 2026,AI - 787 Refurbishment,"VT-NAC status changed from ""Ongoing"" to ""Refurbished""",,,
+,33,3 August 2026,AI - Wide Body,"VT-NAC status changed from ""Old"" to ""New""",,,
+,34,3 August 2026,AI - 787 Refurbishment,VT-ANZ ferried to Shanghai for refurbishment,,,
+,35,3 August 2026,AI - 787 Refurbishment,Shanghai added to list of cities where refurbishement is taking place,,,
+,36,3 August 2026,Overview,Shanghai added to list of cities where refurbishement is taking place,,,
+,37,8 August 2026,Future Aircraft,MSN1320 (VT-AWD) status changed from first test flight completed to fourth test flight completed,,,
+,38,9 August 2026,AI - 787 Refurbishment,VT-ANR ferried to Victorville for refurbishment,,,
+,39,9 August 2026,Vistara Aircraft,VT-TNX finished refresh and is now back in service,,,
+,40,9 August 2026,AI - Narrow Body,"VT-TNX updated to ""New"" from ""NewV""",,,
+,41,9 August 2026,AIX - 737MAX Refurbishment,"VT-BWC status changed from ""To Be Refurbished"" to ""Refurbished""",,,
+,42,9 August 2026,AIX - 737MAX Refurbishment,"VT-BXA status changed from ""To Be Refurbished"" to ""Refurbished""",,,
+,43,9 August 2026,AIX - 737MAX Refurbishment,"VT-BWG status changed from ""To Be Refurbished"" to ""Refurbished""",,,
+,44,9 August 2026,AIX - 737MAX Refurbishment,"VT-BWF status changed from ""To Be Refurbished"" to ""Ongoing""",,,
+,45,9 August 2026,AIX - 737MAX Refurbishment,"VT-BWH status changed from ""To Be Refurbished"" to ""Ongoing""",,,
+,46,9 August 2026,AIX - 737MAX Refurbishment,"VT-BWV status changed from ""To Be Refurbished"" to ""Ongoing""",,,
+,47,12 August 2026,AIX - 737MAX Refurbishment,"VT-BWV status changed from ""Ongoing"" to ""Refurbished""",,,
+,48,12 August 2026,AIX - 737MAX Refurbishment,"VT-BWF status changed from ""Ongoing"" to ""Refurbished""",,,
+,49,13 August 2026,Vistara Aircraft,Vistara a321neos added to Vistara Aircraft page,,,
+,50,13 August 2026,Vistara Aircraft,VT-TVA ferried to Hosur for refresh,,,
+,51,17 August 2026,AI - Narrow Body,VT-TNN transferred to Air India Express,,,
+,52,31 August 2026,Future Aircraft,MSN1320 (VT-AWD) status changed from fourth test flight completed to delivered,,,
+,53,31 August 2026,AI - Wide Body,MSN1310 (VT-AWC) added as a new aircraft to AI - Wide Body page,,,
+,54,2 September 2026,AI - 787 Refurbishment,VT-NAA ferried to Shanghai for refurbishment,,,
+,55,28 September 2026,Future Aircraft,MSN831 status changed from Being Prepped for Paint & Engines to Being Prepped for Engines,,,
+,56,28 September 2026,Future Aircraft,MSN835 status changed from Aircraft Being Assembled to Being Prepped for Engines,,,
+,57,28 September 2026,Vistara Aircraft,VT-TVA finished refresh and is now back in service,,,
+,58,28 September 2026,AI - Narrow Body,"VT-TVA updated to ""New"" from ""NewV""",,,
+,59,28 September 2026,AI - Narrow Body,VT-TYE transferred to Air India Express,,,
+,60,28 September 2026,AI - Narrow Body,VT-TNM transferred to Air India Express,,,
+,61,28 September 2026,AI - Narrow Body,VT-TYF transferred to Air India Express,,,
+,62,28 September 2026,AI - Narrow Body,VT-TNL transferred to Air India Express,,,
+,63,28 September 2026,AI - Narrow Body,VT-TYD transferred to Air India Express,,,
+,64,28 September 2026,AI - Narrow Body,VT-TYG transferred to Air India Express,,,
+,65,28 September 2026,Future Aircraft,"MSN831 registered as ""VT-JRQ""",,,
+,66,28 September 2026,Future Aircraft,"MSN835 registered as ""VT-JRR""",,,
+,67,28 September 2026,Future Aircraft,"MSN1353 registered as ""VT-AWE""",,,
+,68,6 October 2026,Future Aircraft,MSN1353 (VT-AWE) status changed from To be Assembled to Aircraft being Assembled,,,
+,69,11 October 2026,AI - 787 Refurbishment,"VT-ANC status changed from ""Ongoing"" to ""Refurbished""",,,
+,70,11 October 2026,AI - Wide Body,"VT-ANC status changed from ""Old"" to ""New""",,,
+,71,11 October 2026,Vistara Aircraft,VT-TQM finished refresh and is now back in service,,,
+,72,11 October 2026,AI - Narrow Body,"VT-TQM updated to ""New"" from ""NewV""",,,
+,73,11 October 2026,Vistara Aircraft,VT-TNZ ferried to Hosur for refresh,,,
+,74,11 October 2026,Vistara Aircraft,VT-TVB ferried to Nagpur for refresh,,,
+,75,22 October 2026,AI - 787 Refurbishment,"VT-NAA status changed from ""Ongoing"" to ""Refurbished""",,,
+,76,22 October 2026,AI - Wide Body,"VT-NAA status changed from ""Old"" to ""New""",,,
+,77,22 October 2026,Future Aircraft,MSN802 (VT-JRP) status changed from Being Prepped for First Flight to Aircraft Under Testing,,,
+,78,22 October 2026,AIX - 737MAX Refurbishment,"VT-BWI status changed from ""To Be Refurbished"" to ""Refurbished""",,,
+,79,11 November 2026,Future Aircraft,MSN1353 (VT-AWE) status changed from Aircraft being Assembled to Being Prepped for First Flight,,,
+,80,11 November 2026,Future Aircraft,MSN831 (VT-JRQ) status changed from Being Prepped for Engines to Being Prepped for First Flight,,,
+,81,11 November 2026,Future Aircraft,MSN802 (VT-JRP) status changed from Being Prepped for First Flight to Third Test Flight Completed,,,
+,82,17 November 2026,Future Aircraft,"MSN853 registered as ""VT-JRS""",,,
+,83,17 November 2026,Future Aircraft,MSN853 (VT-JRS) status changed from To be Assembled to Aircraft being Assembled,,,
+,84,26 November 2026,AI - Wide Body,MSN898 (a350-1000) added as a new aircraft to Future Aircraft,,,
+,85,26 November 2026,AI - Wide Body,MSN908 (a350-1000) added as a new aircraft to AI - Future Aircraft,,,
+,86,26 November 2026,AI - Wide Body,MSN929 (a350-1000) added as a new aircraft to AI - Future Aircraft,,,
+,87,1 December 2026,Future Aircraft,MSN1353 (VT-AWE) status changed from Being Prepped for First Flight to Aircraft under Testing,,,
+,88,1 December 2026,Future Aircraft,MSN831 (VT-JRQ) status changed from Being Prepped for First Flight to Aircraft under Testing,,,
+,89,1 December 2026,Future Aircraft,MSN802 (VT-JRP) status changed from Third Test Flight Completed to Aircraft under Testing,,,
+,90,2 December 2026,Future Aircraft,MSN864 status changed from To be Assembled to Aircraft being Assembled,,,
+,91,2 December 2026,Future Aircraft,MSN869 status changed from To be Assembled to Aircraft being Assembled,,,
+,92,8 December 2026,Future Aircraft,MSN802 (VT-JRP) status changed from Aircraft under Testing to delivered,,,
+,93,14 December 2026,Future Aircraft,MSN831 (VT-JRQ) status changed from Aircraft under Testing to delivered,,,
+,94,14 December 2026,AI - Wide Body,VT-JRP (A350-1000) added as a new aircraft to AI - Wide Body page,,,
+,95,14 December 2026,AI - Wide Body,VT-JRQ (A350-1000) added as a new aircraft to AI - Wide Body page,,,
+,96,14 December 2026,AI - Wide Body,Seat Count added for VT-JRQ and VT-JRP,,,
+,97,20 December 2026,Future Aircraft,MSN1351 (VT-AWE) status changed from Aircraft under Testing to delivered,,,
+,98,20 December 2026,AI - Wide Body,VT-AWE (B787-9) added as a new aircraft to AI - Wide Body page,,,
