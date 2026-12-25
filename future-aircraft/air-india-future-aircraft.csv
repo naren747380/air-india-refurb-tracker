@@ -3,10 +3,13 @@
 ,Future Boeing Aircraft,,,,,,Future Airbus Aircraft,,,,
 ,No.,MSN,Aircraft,Registeration ,Status,,No.,MSN,Aircraft,Registeration ,Status
 ,1,MSN1251,787-9,VT-AWA,Delivered,,1,MSN719,A350-1000,VT-JRO,Delivery Delayed due to Seats (Aircraft Ready)
-,2,MSN1301,787-9,VT-AWB,Delivered,,2,MSN802,A350-1000,VT-JRP,Being Prepped for First Flight
-,3,MSN1310,787-9,VT-AWC,Delivered,,3,MSN831,A350-1000,TBD,Being Prepped for Paint & Engines
-,4,MSN1320,787-9,VT-AWD,Being Prepped for First Flight,,4,MSN835,A350-1000,TBD,Aircraft being Assembled
-,5,MSN1353,787-9,TBD,To Be Assembled,,5,MSN853,A350-1000,TBD,To Be Assembled
-,,,,,,,6,MSN864,A350-1000,TBD,To Be Assembled
-,,,,,,,7,MSN869,A350-1000,TBD,To Be Assembled
-,,,,,,,8,MSN914,A350-900,TBD,To Be Assembled
+,2,MSN1301,787-9,VT-AWB,Delivered,,2,MSN802,A350-1000,VT-JRP,Delivered
+,3,MSN1310,787-9,VT-AWC,Delivered,,3,MSN831,A350-1000,VT-JRQ,Delivered
+,4,MSN1320,787-9,VT-AWD,Delivered,,4,MSN835,A350-1000,VT-JRR,Being Prepped for Engines
+,5,MSN1353,787-9,VT-AWE,Delivered,,5,MSN853,A350-1000,VT-JRS,Aircraft being Assembled
+,,,,,,,6,MSN864,A350-1000,TBD,Aircraft being Assembled
+,,,,,,,7,MSN869,A350-1000,TBD,Aircraft being Assembled
+,,,,,,,8,MSN898,A350-1000,TBD,To Be Assembled
+,,,,,,,9,MSN908,A350-1000,TBD,To Be Assembled
+,,,,,,,10,MSN914,A350-900,TBD,To Be Assembled
+,,,,,,,11,MSN929,A350-1000,TBD,To Be Assembled
