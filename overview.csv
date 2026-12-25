@@ -1,41 +1,42 @@
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
-,,Refurbishment Update,,,,,,
-,,Airline,Aircraft Type,Variant,Count,Refurbished,Undergoing Refurbishment,Yet to start Refurbishment
-,,Air India,A320 Family,A320neo,27,27,0,0
-,,Air India,A320 Family,A320-200,4,0,0,4
-,,Air India,A320 Family,A321-200,13,0,0,13
-,,Air India,787,-8,26,2,3,21
-,,Air India,777,-300ER,13,0,0,13
-,,Air India Express,737MAX,8,50,4,0,46
-,,Total,,,133,33,3,97
-,,,,,,,,
-,,,,,,,,
-,,Refurbishment Location,,,,,,
-,,Location,Airline,Family,Variant,Refurbished,Undergoing Refurbishment,Average Time (In Days)
-,,Hosur,Air India,A320neo Family,A320neo,10,0,35
-,,Nagpur,Air India,A320neo Family,A320neo,12,0,21
-,,Hyderabad,Air India,A320neo Family,A320neo,5,0,19.2
-,,Victorville,Air India,B787,-8,2,3,-
-,,Thiruvananthapuram,Air India Express,737MAX,8,4,0,-
-,,Total,,,,33,3,20.09
-,,,,,,,,
-,,,,,,,,
-,,Refresh,,,,,,
-,,Airline,Aircraft Type,Variant,Count,Refreshed,Undergoing Refresh,Yet to start Refresh
-,,Air India,777,-300ER,13,6,0,7
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
-,,,Note:,,,,,
-,,,This page would not be possible without the immense support of my fellow Indian Aviation Geeks so a big thanks to all of them particularily ,,,,,
-,,,@TIAG747,,,,,
-,,,@KaptainPetrovs,,,,,
-,,,@KarlekarPranav,,,,,
-,,,,,,,,
-,,,"This sheet is not associated with Air India Limited, their contractors, or any other agency. This is an attempt to track the progress of the refurbishement															",,,,,
-,,,program that has started in the second half of 2024. As it's an independent project the data here should be considered as an approximation of the actual value,,,,,
-,,,rather then being considered as the actual value. The data indicated here is NOT official in nature,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,Refurbishment Update,,,,,,,
+,,Airline,Aircraft Type,Variant,Count,Refurbished,Undergoing Refurbishment,Yet to start Refurbishment,
+,,Air India,A320 Family,A320neo,27,27,0,0,
+,,Air India,A320 Family,A320-200,4,0,0,4,
+,,Air India,A320 Family,A321-200,13,0,0,13,
+,,Air India,787,-8,26,6,2,18,
+,,Air India,777,-300ER,13,0,0,13,
+,,Air India Express,737MAX,8,50,10,1,39,
+,,Total,133,43,3,87,,,
+,,,,,,,,,
+,,,,,,,,,
+,,Refurbishment Location,,,,,,,
+,,Location,Airline,Family,Variant,Refurbished,Undergoing Refurbishment,Average Time (In Days),
+,,Hosur,Air India,A320neo Family,A320neo,10,0,35,
+,,Nagpur,Air India,A320neo Family,A320neo,12,0,21,
+,,Hyderabad,Air India,A320neo Family,A320neo,5,0,19.2,
+,,Victorville,Air India,B787,-8,4,2,-,
+,,Shanghai,Air India,B787,-8,2,0,-,
+,,Thiruvananthapuram,Air India Express,737MAX,8,10,1,-,
+,,Total,43,3,15.42,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,Refresh,,,,,,,
+,,Airline,Aircraft Type,Variant,Count,Refreshed,Undergoing Refresh,Yet to start Refresh,
+,,Air India,777,-300ER,13,6,0,7,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,Spreadsheet built with love by Naren Ayinala :),,,,,,
+,,,,,,,,,
+,,,Note:,,,,,,
+,,,This page would not be possible without the immense support of my fellow Indian Aviation Geeks so a big thanks to all of them particularily ,,,,,,
+,,,@TIAG747,,,,,,
+,,,@KaptainPetrovs,,,,,,
+,,,@KarlekarPranav,,,,,,
+,,,,,,,,,
+,,,"This sheet is not associated with Air India Limited, their contractors, or any other agency. This is an attempt to track the progress of the refurbishement",,,,,,
+,,,program that has started in the second half of 2024. As it's an independent project the data here should be considered as an approximation of the actual value,,,,,,
+,,,rather then being considered as the actual value. The data indicated here is NOT official in nature,,,,,,
