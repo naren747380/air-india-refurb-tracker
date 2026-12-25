@@ -1,44 +1,9 @@
-# Air India Fleet Refurbishment Tracker
+(Not writing a traditional README for this, but rather something I think will be more useful? idk I need sleep)
 
-A running tracker of Air India's cabin refurbishment progress across its fleet. Originally maintained as a public Google Sheet, mirrored here as structured data.
+We crossed over 800,000 users for this sheet, so yay :D. 
 
-**Live sheet:** [Air India Refurbishment Tracker](https://docs.google.com/spreadsheets/d/1C6kzas2fi1WPFAg5JE7R3MBDDX2FfOo2lVp8XfOnh7I/edit)
+Anyway this is only the "csv" data of the Air India Refurbishment Sheet Tracker (no scripts, only csv). Unlike, what others have claimed this is not an official tracker, but rather an attempt by me to track it. To those who thought it was official, while I am flattered by you guys, sadly thats not the case. I have been tracking the data since 2023 and am happy to say this sheet has been used by over 800,000 people :D. I use some basic scripts to scrape over 30 websites to gather the data and update my excel sheet (I have stopped twitter updates now, may resume it later not sure though). I usually do a major update, where I verify allllll my data, once a year and then I do minor updates on a rolling basis. Many of you guys, have asked me to publish the csv data, so here it is. Some of you guys, have also asked me to publish the scripts I use for scraping. While I wish I can, I have been told not to (for various reasons I can't disclose ૮(˶ㅠ︿ㅠ)ა). 
 
-**Reach:** Referenced 10,000+ times on Twitter.
+If you guys spot anything wrong or off, please feel free to email me at ayinala@gmail.com. Once again, the redesign and a lot of the data tabulation took place on 25th of December 2026 and with me only having some 12 hours of sleep over 5 days (thank you cmsc216, math241, and math401 you guys made me hate myself) so there is bound to be somewhere where I messed up (could also be the reason why this entire readme sounds like it has been written by a third grader who doesn't know how to speak english or the basics of punctuation). Once again, thanks for using it means a lot. 
 
-## What this tracks
-
-Air India committed over $400M to refurbish its legacy widebody (787-8, 777) and narrowbody (A320neo family) fleet cabins, including new seats, updated IFE, and a new Premium Economy cabin on widebodies. This tracker follows that program aircraft by aircraft, so you can see which tail numbers have completed refurbishment, which are currently at the retrofit facility, and which haven't started yet.
-
-## Structure
-
-| Path | Contents |
-|---|---|
-| `overview.csv` | Fleet wide summary. For each aircraft type/variant: total count, how many refurbished, how many undergoing refurbishment, and how many yet to start |
-| `wide-body/air-india-wide-body-list.csv` | Full registry of Air India widebody aircraft |
-| `wide-body/777-family-refurbishment.csv` | Per aircraft tracking for the 777 family: registration, status, refurbishment location, date ferried in/out, and turnaround duration |
-| `wide-body/777-family-refresh.csv` | Tracks the lighter "refresh" program on 777s, separate from full refurbishment |
-| `wide-body/787-family-refurbishment.csv` | Same structure as above, for the 787 family |
-| `narrow-body/air-india-narrow-body-list.csv` | Full registry of Air India narrowbody aircraft |
-| `narrow-body/a320-family-refurbishment.csv` | Per aircraft tracking for the A320neo family, same columns as the widebody sheets |
-| `vistara-and-aix-aircraft/` | Fleet status for aircraft from the merged Vistara and Air India Express (AIX Connect) operations |
-| `future-aircraft/` | Upcoming aircraft to be delivered soon |
-| `update-log/update-log.csv` | A log of edits made to the tracker itself, with the date, page, and what changed |
-
-**Per aircraft columns** (wide-body and narrow-body refurbishment files): `No.`, `Aircraft`, `Registration`, `Status`, `Location`, `Date Ferried`, `Date Finished`, `Duration (days)`
-
-## Methodology
-
-Data is gathered from over 20 reliable sources and updated roughly every week. Check `update-log/update-log.csv` if you want to see exactly when updates were made and what changed.
-
-## Why this exists
-
-Built out of a personal interest in aviation and fleet operations. No single public source was tracking Air India's refurbishment progress at the aircraft level, so I started keeping one.
-
-## Usage
-
-Data is provided as is for anyone to use or build on. A credit or link back is appreciated but not required.
-
-## Questions
-
-Email me at ayinala@gmail.com if you have questions, corrections, or spot something outdated.
+P.S I will prolly add the CSV data of Chennai Metro Tuneling System, Mumbai metro pier construction, and some others soon. Just need some time. 
