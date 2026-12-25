@@ -1,54 +1,54 @@
-,,,,,,,,,,,,,,,,,,,
-,,Status Type ,,,,,,,Split,,,,,,,,,Cabin Type,
-,,New,Cabin introduced by Tata Group as part of Refurbishment Program,,,,,,Type,777-200,777-300ER,787-8,787-9,A350-900,A350-1000,Total,,F,First
-,,Old ,Pre-Tata group cabin,,,,,,New,0,0,2,3,6,1,12,,C,Bussiness
-,,NewV,Vistara Cabin,,,,,,Old ,0,7,24,0,0,0,31,,W,Premium Economy
-,,NewD,Delta Airlines Cabin,,,,,,NewV,0,0,0,6,0,0,6,,Y,Economy 
-,,NewE,Etihad Airways Cabin,,,,,,NewD,0,0,0,0,0,0,0,,,
-,,Old (Refreshed),"Pre-Tata group cabin but with new cloth, carpet, fixed IFEs etc. ",,,,,,NewE,0,6,0,0,0,0,6,,,
-,,,,,,,,,Old (Refreshed),0,6,0,0,0,0,6,,,
-,,,,,,,,,Total,0,19,26,9,6,1,61,,,
-,,,,,,,,,,,,,,,,,,,
-,,,,,,,,,,,,,,,,,,,
-,,,,,,,,,,,,,,,,,,,
-,Main Legacy Aircraft,,,,,,,,,,Aicraft Leased Post Tata Acquisition,,,,,,,,
-,No.,Aircraft,Registeration ,Status,F,C,W,Y,Total ,,No.,Aircraft,Registeration ,Status,F,C,W,Y,Total 
-,1,787-8,VT-ANA,Old ,0,18,0,238,256,,1,777-300ER,VT-AEM,NewE,8,40,0,280,328
-,2,787-8,VT-ANC,Old ,0,18,0,238,256,,2,777-300ER,VT-AEN,NewE,8,40,0,280,328
-,3,787-8,VT-AND,Old ,0,18,0,238,256,,3,777-300ER,VT-AEO,NewE,8,40,0,280,328
-,4,787-8,VT-ANE,Old ,0,18,0,238,256,,4,777-300ER,VT-AEP,NewE,8,40,0,280,328
-,5,787-8,VT-ANG,Old ,0,18,0,238,256,,5,777-300ER,VT-AEQ,NewE,8,40,0,280,328
-,6,787-8,VT-ANH,Old ,0,18,0,238,256,,6,777-300ER,VT-AER,NewE,8,40,0,280,328
-,7,787-8,VT-ANI,Old ,0,18,0,238,256,,,,,,,,,,
-,8,787-8,VT-ANJ,Old ,0,18,0,238,256,,Vistara Aicraft,,,,,,,,
-,9,787-8,VT-ANK,Old ,0,18,0,238,256,,No.,Aircraft,Registeration ,Status,F,C,W,Y,Total 
-,10,787-8,VT-ANL,Old ,0,18,0,238,256,,1,787-9,VT-TSD,NewV,0,30,21,248,299
-,11,787-8,VT-ANM,Old ,0,18,0,238,256,,2,787-9,VT-TSE,NewV,0,30,21,248,299
-,12,787-8,VT-ANN,Old ,0,18,0,238,256,,3,787-9,VT-TSH,NewV,0,30,21,248,299
-,13,787-8,VT-ANO,Old ,0,18,0,238,256,,4,787-9,VT-TSN,NewV,0,30,21,248,299
-,14,787-8,VT-ANP,New,0,20,25,205,250,,5,787-9,VT-TSO,NewV,0,30,21,248,299
-,15,787-8,VT-ANQ,Old ,0,18,0,238,256,,6,787-9,VT-TSP,NewV,0,30,21,248,299
-,16,787-8,VT-ANR,Old ,0,18,0,238,256,,,,,,,,,,
-,17,787-8,VT-ANS,Old ,0,18,0,238,256,,,,,,,,,,
-,18,787-8,VT-ANP,New,0,20,25,205,250,,Aicraft Acquired Post Tata Acquisition,,,,,,,,
-,19,787-8,VT-ANU,Old ,0,18,0,238,256,,No.,Aircraft,Registeration ,Status,F,C,W,Y,Total 
-,20,787-8,VT-ANV,Old ,0,18,0,238,256,,1,A350-900,VT-JRA,New,0,28,24,264,316
-,21,787-8,VT-ANW,Old ,0,18,0,238,256,,2,A350-900,VT-JRB,New,0,28,24,264,316
-,22,787-8,VT-ANX,Old ,0,18,0,238,256,,3,A350-900,VT-JRH,New,0,28,24,264,316
-,23,787-8,VT-ANY,Old ,0,18,0,241,259,,4,A350-900,VT-JRE,New,0,28,24,264,316
-,24,787-8,VT-ANZ,Old ,0,18,0,241,259,,5,A350-900,VT-JRF,New,0,28,24,264,316
-,25,787-8,VT-NAA,Old ,0,18,0,241,259,,6,A350-900,VT-JRI,New,0,28,24,264,316
-,26,787-8,VT-NAC,Old ,0,18,0,241,259,,7,787-9,VT-AWA,New,0,30,28,238,296
-,27,777-300ER,VT-ALJ,Old (Refreshed),4,35,0,303,342,,8,A350-1000,VT-JRO,New,To Be Revealed Soon,,,,
-,28,777-300ER,VT-ALK,Old (Refreshed),4,35,0,303,342,,9,787-9,VT-AWB,New,0,30,28,238,296
-,29,777-300ER,VT-ALL,Old (Refreshed),4,35,0,303,342,,10,787-9,VT-AWC,New,0,30,28,238,296
-,30,777-300ER,VT-ALM,Old ,4,35,0,303,342,,,,,,,,,,
-,31,777-300ER,VT-ALN,Old ,4,35,0,303,342,,,,,,,,,,
-,32,777-300ER,VT-ALO,Old ,4,35,0,303,342,,,,,,,,,,
-,33,777-300ER,VT-ALP,Old ,4,35,0,303,342,,,,,,,,,,
-,34,777-300ER,VT-ALQ,Old ,4,35,0,303,342,,,,,,,,,,
-,35,777-300ER,VT-ALR,Old ,4,35,0,303,342,,,,,,,,,,
-,36,777-300ER,VT-ALS,Old (Refreshed),4,35,0,303,342,,,,,,,,,,
-,37,777-300ER,VT-ALT,Old (Refreshed),4,35,0,303,342,,,,,,,,,,
-,38,777-300ER,VT-ALU,Old (Refreshed),4,35,0,303,342,,,,,,,,,,
-,39,777-300ER,VT-ALX,Old ,4,35,0,303,342,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,
+,,Status Type ,,,,,,,Split,,,,,,,,,Cabin Type,,,,,
+,,New,Cabin introduced by Tata Group as part of Refurbishment Program,,,,,,Type,777-200,777-300ER,787-8,787-9,A350-900,A350-1000,Total,,F,First,,,,
+,,Old ,Pre-Tata group cabin,,,,,,New,0,0,6,5,6,2,19,,C,Bussiness,,,,
+,,NewV,Vistara Cabin,,,,,,Old ,0,7,20,0,0,0,27,,W,Premium Economy,,,,
+,,NewD,Delta Airlines Cabin,,,,,,NewV,0,0,0,6,0,0,6,,Y,Economy ,,,,
+,,NewE,Etihad Airways Cabin,,,,,,NewD,0,0,0,0,0,0,0,,,,,,,
+,,Old (Refreshed),"Pre-Tata group cabin but with new cloth, carpet, fixed IFEs etc. ",,,,,,NewE,0,6,0,0,0,0,6,,,,,,,
+,,,,,,,,,Old (Refreshed),0,6,0,0,0,0,6,,,,,,,
+,,,,,,,,,Total,0,19,26,11,6,2,64,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,
+,Main Legacy Aircraft,,,,,,,,,,Aicraft Leased Post Tata Acquisition,,,,,,,,,,,,
+,No.,Aircraft,Registeration ,Status,F,C,W,Y,Total ,,No.,Aircraft,Registeration ,Status,F,C,W,Y,Total ,,,,
+,1,787-8,VT-ANA,Old ,0,18,0,238,256,,1,777-300ER,VT-AEM,NewE,8,40,0,280,328,,,,
+,2,787-8,VT-ANC,New,0,20,25,205,250,,2,777-300ER,VT-AEN,NewE,8,40,0,280,328,,,,
+,3,787-8,VT-AND,Old ,0,18,0,238,256,,3,777-300ER,VT-AEO,NewE,8,40,0,280,328,,,,
+,4,787-8,VT-ANE,Old ,0,18,0,238,256,,4,777-300ER,VT-AEP,NewE,8,40,0,280,328,,,,
+,5,787-8,VT-ANG,Old ,0,18,0,238,256,,5,777-300ER,VT-AEQ,NewE,8,40,0,280,328,,,,
+,6,787-8,VT-ANH,Old ,0,18,0,238,256,,6,777-300ER,VT-AER,NewE,8,40,0,280,328,,,,
+,7,787-8,VT-ANI,Old ,0,18,0,238,256,,,,,,,,,,,,,,
+,8,787-8,VT-ANJ,Old ,0,18,0,238,256,,Vistara Aicraft,,,,,,,,,,,,
+,9,787-8,VT-ANK,Old ,0,18,0,238,256,,No.,Aircraft,Registeration ,Status,F,C,W,Y,Total ,,,,
+,10,787-8,VT-ANL,Old ,0,18,0,238,256,,1,787-9,VT-TSD,NewV,0,30,21,248,299,,,,
+,11,787-8,VT-ANM,Old ,0,18,0,238,256,,2,787-9,VT-TSE,NewV,0,30,21,248,299,,,,
+,12,787-8,VT-ANN,Old ,0,18,0,238,256,,3,787-9,VT-TSH,NewV,0,30,21,248,299,,,,
+,13,787-8,VT-ANO,Old ,0,18,0,238,256,,4,787-9,VT-TSN,NewV,0,30,21,248,299,,,,
+,14,787-8,VT-ANP,New,0,20,25,205,250,,5,787-9,VT-TSO,NewV,0,30,21,248,299,,,,
+,15,787-8,VT-ANQ,Old ,0,18,0,238,256,,6,787-9,VT-TSP,NewV,0,30,21,248,299,,,,
+,16,787-8,VT-ANR,Old ,0,18,0,238,256,,,,,,,,,,,,,,
+,17,787-8,VT-ANS,Old ,0,18,0,238,256,,,,,,,,,,,,,,
+,18,787-8,VT-ANP,New,0,20,25,205,250,,Aicraft Acquired Post Tata Acquisition,,,,,,,,,,,,
+,19,787-8,VT-ANU,Old ,0,18,0,238,256,,No.,Aircraft,Registeration ,Status,F,C,W,Y,Total ,,,,
+,20,787-8,VT-ANV,Old ,0,18,0,238,256,,1,A350-900,VT-JRA,New,0,28,24,264,316,,,,
+,21,787-8,VT-ANW,Old ,0,18,0,238,256,,2,A350-900,VT-JRB,New,0,28,24,264,316,,,,
+,22,787-8,VT-ANX,Old ,0,18,0,238,256,,3,A350-900,VT-JRH,New,0,28,24,264,316,,,,
+,23,787-8,VT-ANY,Old ,0,18,0,241,259,,4,A350-900,VT-JRE,New,0,28,24,264,316,,,,
+,24,787-8,VT-ANZ,New,0,20,25,205,250,,5,A350-900,VT-JRF,New,0,28,24,264,316,,,,
+,25,787-8,VT-NAA,New,0,20,25,205,250,,6,A350-900,VT-JRI,New,0,28,24,264,316,,,,
+,26,787-8,VT-NAC,New,0,20,25,205,250,,7,787-9,VT-AWA,New,0,30,28,238,296,,,,
+,27,777-300ER,VT-ALJ,Old (Refreshed),4,35,0,303,342,,8,787-9,VT-AWB,New,0,30,28,238,296,,,,
+,28,777-300ER,VT-ALK,Old (Refreshed),4,35,0,303,342,,9,787-9,VT-AWC,New,0,30,28,238,296,,,,
+,29,777-300ER,VT-ALL,Old (Refreshed),4,35,0,303,342,,10,787-9,VT-AWD,New,0,30,28,238,296,,,,
+,30,777-300ER,VT-ALM,Old ,4,35,0,303,342,,11,A350-1000,VT-JRP,New,0,44,32,282,358,,,,
+,31,777-300ER,VT-ALN,Old ,4,35,0,303,342,,12,A350-1000,VT-JRQ,New,0,44,32,282,358,,,,
+,32,777-300ER,VT-ALO,Old ,4,35,0,303,342,,13,787-9,VT-AWE,New,0,30,28,238,296,,,,
+,33,777-300ER,VT-ALP,Old ,4,35,0,303,342,,,,,,,,,,,,,,
+,34,777-300ER,VT-ALQ,Old ,4,35,0,303,342,,,,,,,,,,,,,,
+,35,777-300ER,VT-ALR,Old ,4,35,0,303,342,,,,,,,,,,,,,,
+,36,777-300ER,VT-ALS,Old (Refreshed),4,35,0,303,342,,,,,,,,,,,,,,
+,37,777-300ER,VT-ALT,Old (Refreshed),4,35,0,303,342,,,,,,,,,,,,,,
+,38,777-300ER,VT-ALU,Old (Refreshed),4,35,0,303,342,,,,,,,,,,,,,,
+,39,777-300ER,VT-ALX,Old ,4,35,0,303,342,,,,,,,,,,,,,,
